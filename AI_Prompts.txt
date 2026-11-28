@@ -3,6 +3,10 @@ Copy-ready AI prompts
 
 Choose a prompt, paste it into a chat assistant, and answer with fictional or rounded figures. Keep identifying and account details offline.
 
+AI Lab 01 · Try a first budget question.
+
+I am practicing with fictional numbers. After bills I have $100. I want to keep $50 in checking. Calculate what remains in two lines. Then ask one question about bills due before my next payday.
+
 AI Prompt 01 · Estimate what is available.
 
 Help me see what I can realistically set aside. Ask one question at a time. Use rounded amounts only. Start with take-home pay and the bills due before my next payday. Ask about regular essentials, variable essentials, minimum debt payments, and money assigned to known future bills. Build a typical-month and a tight-month table. Show the minus signs and all subtotals. Put any uncertain income on a separate line. Ask me how much room I want to leave in checking. Leave the decision to move money blank for me.
@@ -58,6 +62,10 @@ I will paste a short public or fictional fee excerpt. Extract the fund name if i
 AI Prompt 14 · Compare two small-purchase schedules.
 
 I will give you a monthly dollar amount, two fictional order schedules, and a fee per order. Count the orders in each schedule and show the total fees and fees as a share of the dollars set aside. State whether the example assumes the fees come out of those dollars or are paid separately. List any price, timing, or account details the exercise leaves unknown. Ask me to check the current brokerage fee schedule for the exact orders.
+
+AI Lab 02 · Verify a fee in a public document.
+
+Use the public fund document or excerpts I provide. Return the ticker, the date on the summary prospectus, the annual operating expense ratio with its percent sign, the exact row label, and the printed page number if shown. Find any newer dated supplement and state what it changes. Quote only the field or a short phrase that helps me find it. Say “not found in the supplied material” for missing facts. List brokerage charges separately. Show the estimated annual fund cost on a steady $1,000 balance and show the arithmetic.
 
 AI Prompt 15 · Prepare a first-month checklist.
 

@@ -553,3 +553,49 @@ Your notes: ________________________________________
 Example: Three reviews / verify provider and fund terms
 
 Your notes: ________________________________________
+
+## Worksheet 13 · Check a public fund document
+
+Use the issuer's original document. Write each number with its unit, the exact row, and a link or file date you can check again.
+
+**Fund and ticker**
+
+Example: Vanguard fund, VTI
+
+Your notes: ________________________________________
+
+**Public source and document date**
+
+Example: Issuer summary prospectus, April 28, 2026
+
+Your notes: ________________________________________
+
+**Fee row and printed page**
+
+Example: Total annual fund operating expenses, printed page 1
+
+Your notes: ________________________________________
+
+**Annual rate with percent sign**
+
+Example: 0.03%
+
+Your notes: ________________________________________
+
+**Supplement or update and its date**
+
+Example: July 29, 2026: fund and index naming changes
+
+Your notes: ________________________________________
+
+**Steady-balance example**
+
+Example: $1,000 at 0.03% for one year is $0.30
+
+Your notes: ________________________________________
+
+**Brokerage cost or question and its source**
+
+Example: Check the broker's current schedule separately
+
+Your notes: ________________________________________
