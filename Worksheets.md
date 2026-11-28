@@ -1,601 +1,291 @@
-# Your First Investment Plan with AI · Worksheets
+# Your First Investment Plan with AI
 
-Use the examples for practice. Replace them with your own notes offline.
+## The workbook
 
-## Worksheet 01 · My two kinds of month
+Record official source labels and dates beside the facts you use. You can complete the blank lines in a text editor or use the fillable PDF.
 
-Use take-home amounts. Keep an uncertain deposit outside the money you expect to use. Write the smallest available balance with its date.
+## Worksheet 01. The cash calendar
 
-**Take-home pay in a typical month**
+**About 6 minutes.** Enter your starting balance and the next dated bills and deposits. Keep expected cash outside today's available total.
 
-Example: $2,450
+**Filled example**
 
-Your notes: ________________________________________
+- Starting date and available cash: Wednesday: $280
+- Next payments, amounts and dates: Thursday: $180 insurance and $70 groceries
+- Lowest balance and date: Thursday after groceries: $30
+- Checking margin and reserve floor: $50 checking margin; reserve check is separate
+- Confirmed contribution rule and fallback date: $0 now; review Friday after pay clears
+- Evidence or account entry to check: [C1] Bill schedule; [C2] actual deposit record
 
-**Take-home pay in a tight month**
+**Your blank fields**
 
-Example: $2,350
+- Starting date and available cash: ________ · Source or date: ________
+- Next payments, amounts and dates: ________ · Source or date: ________
+- Lowest balance and date: ________ · Source or date: ________
+- Checking margin and reserve floor: ________ · Source or date: ________
+- Confirmed contribution rule and fallback date: ________ · Source or date: ________
+- Evidence or account entry to check: ________ · Source or date: ________
 
-Your notes: ________________________________________
+## Worksheet 02. A two-fund comparison
 
-**Required and flexible costs plus bill set-asides in each month**
+**About 8 minutes.** Use the same fields and dates for both funds. Write the source tag next to the value or leave the fact open.
 
-Example: $2,350 typical / $2,375 tight
+**Filled example**
 
-Your notes: ________________________________________
+- Investment job and horizon: Long-term U.S. stock exposure across company sizes
+- Fund A, index or objective: Plain Market: large, midsize, small [A1]
+- Fund B, index or objective: Big Company: large companies [B1]
+- Both expense rates and their basis: 0.18% annual for each [A2, B2]
+- One position or concentration field: Largest weight 8.00% and 11.00% [A3, B3]
+- Difference that matters and one open question: Scope differs; full overlap remains open
 
-**Amount left in each month before the margin**
+**Your blank fields**
 
-Example: $100 typical / −$25 tight
+- Investment job and horizon: ________ · Source or date: ________
+- Fund A, index or objective: ________ · Source or date: ________
+- Fund B, index or objective: ________ · Source or date: ________
+- Both expense rates and their basis: ________ · Source or date: ________
+- One position or concentration field: ________ · Source or date: ________
+- Difference that matters and one open question: ________ · Source or date: ________
 
-Your notes: ________________________________________
+## Worksheet 03. Check a public fund document
 
-**Checking margin I want to keep**
+**About 9 minutes.** Record the file, date, printed page, row, unit, and result for each field you check.
 
-Example: $50
+**Filled example**
 
-Your notes: ________________________________________
+- Ticker, listing, and class: VTI; ETF Shares, NYSE Arca [A3]
+- Fact sheet date and index field: September 30, 2026; Investment approach [A1]
+- Holdings or count date and correct column: September 30, 2026; fund column, 3,519 [A2]
+- Fee row, printed page, and value: April 28, 2026; page 1; total annual 0.03% [A3]
+- Later supplement and scope: July 29, 2026; naming changes [S1]
+- Broker or fund evidence still open: Full matched holdings date and broker charges
 
-**Lowest upcoming balance and its date**
+**Your blank fields**
 
-Example: $30 Thursday in the first calendar
+- Ticker, listing, and class: ________ · Source or date: ________
+- Fact sheet date and index field: ________ · Source or date: ________
+- Holdings or count date and correct column: ________ · Source or date: ________
+- Fee row, printed page, and value: ________ · Source or date: ________
+- Later supplement and scope: ________ · Source or date: ________
+- Broker or fund evidence still open: ________ · Source or date: ________
 
-Your notes: ________________________________________
+## Worksheet 04. What the mix owns
 
-**What is available to consider and when**
+**About 7 minutes.** Start with your goal and describe the job of each sleeve. Compare company weights from the same date and scope.
 
-Example: Up to $50 in a usual month after cleared pay
+**Filled example**
 
-Your notes: ________________________________________
+- Goal date and cash left outside the portfolio: Long-term goal; moving cash and reserve outside
+- Portfolio value and investments: $1,000 total; $500 Wide, $500 Focus
+- Company A weight in each fund: 10.00% Wide [W1]; 30.00% Focus [F1]
+- Dollar exposure through each fund: $50 through Wide; $150 through Focus
+- Company exposure as part of the portfolio: $200 out of $1,000, or 20.00%
+- Scope of holdings files or missing evidence: Practice weights only; whole-fund overlap open
 
-## Worksheet 02 · My money jobs and dates
+**Your blank fields**
 
-Write one line for a known bill, one for a surprise, and one for a distant goal. If you use one savings account, make sure the assignments add up to no more than its usable balance.
+- Goal date and cash left outside the portfolio: ________ · Source or date: ________
+- Portfolio value and investments: ________ · Source or date: ________
+- Company A weight in each fund: ________ · Source or date: ________
+- Dollar exposure through each fund: ________ · Source or date: ________
+- Company exposure as part of the portfolio: ________ · Source or date: ________
+- Scope of holdings files or missing evidence: ________ · Source or date: ________
 
-**Known bill, amount, and deadline**
+## Worksheet 05. A decline rehearsal
 
-Example: Apartment deposit, $650 in two months
+**About 6 minutes.** Use fictional values and record the start, the loss, and the end. Keep transfers out of the example.
 
-Your notes: ________________________________________
+**Filled example**
 
-**Assigned to that bill and still needed**
+- Scenario and start value: $1,000 practice portfolio; no flows [P1]
+- Stock and bond assumptions: $800 stocks down 30%; $200 bonds down 5% [P1]
+- Dollar loss by sleeve: $240 stocks and $10 bonds
+- Ending balance and check: $750 ending plus $250 loss equals $1,000
+- Household cash requirement to check: Check any bill due before the next cleared pay
+- Condition for an earlier review: A bill, goal change, or new fund risk
 
-Example: $350 assigned / $300 still needed
+**Your blank fields**
 
-Your notes: ________________________________________
+- Scenario and start value: ________ · Source or date: ________
+- Stock and bond assumptions: ________ · Source or date: ________
+- Dollar loss by sleeve: ________ · Source or date: ________
+- Ending balance and check: ________ · Source or date: ________
+- Household cash requirement to check: ________ · Source or date: ________
+- Condition for an earlier review: ________ · Source or date: ________
 
-**Next saving dates and amounts**
+## Worksheet 06. The fee ledger
 
-Example: Two opportunities of $150 each
+**About 7 minutes.** Put fund costs, per-order charges, and quote costs in different rows. Include dollars and time basis.
 
-Your notes: ________________________________________
+**Filled example**
 
-**Surprise I want to be ready for**
+- Prospectus expense rate and interval: 0.18% annually [F]
+- Annual comparison balance and cost: Steady $1,000 for a year; $1.80
+- Direct charge and number of orders: $2 per buy [B]; three orders would cost $6
+- Quote time, spread, and unit: $69.98 bid, $70.02 ask [Q]; $0.04 per share
+- What a fee waiver or tier applies to: None in this packet; leave the field open
+- Currency, taxes, or broker minimum to check: Minimum and exchange charges still open
 
-Example: An urgent trip or a repair
+**Your blank fields**
 
-Your notes: ________________________________________
+- Prospectus expense rate and interval: ________ · Source or date: ________
+- Annual comparison balance and cost: ________ · Source or date: ________
+- Direct charge and number of orders: ________ · Source or date: ________
+- Quote time, spread, and unit: ________ · Source or date: ________
+- What a fee waiver or tier applies to: ________ · Source or date: ________
+- Currency, taxes, or broker minimum to check: ________ · Source or date: ________
 
-**Reserve amount today and floor I chose**
+## Worksheet 07. A local rules checklist
 
-Example: $300 today / $400 starting floor
+**About 6 minutes.** Use the actual market and account you would compare. Record the official source for every local rule you use.
 
-Your notes: ________________________________________
+**Filled example**
 
-**Far-off goal and money assigned**
+- Jurisdiction and account type: Taiwan; generic brokerage account
+- Exchange, ticker and fund issuer: TWSE 0050; Yuanta [L1]
+- Issuer disclosure with its exact fee label: Management fee tier, not verified total [L2]
+- Minimum order, lot size and timing source: Check the local broker's current order guide
+- Trading, spending and fund currencies: Record each currency separately
+- Authority, tax year or question to verify: Relevant Ministry of Finance guidance; leave open
 
-Example: More choices years from now / label separately
+**Your blank fields**
 
-Your notes: ________________________________________
+- Jurisdiction and account type: ________ · Source or date: ________
+- Exchange, ticker and fund issuer: ________ · Source or date: ________
+- Issuer disclosure with its exact fee label: ________ · Source or date: ________
+- Minimum order, lot size and timing source: ________ · Source or date: ________
+- Trading, spending and fund currencies: ________ · Source or date: ________
+- Authority, tax year or question to verify: ________ · Source or date: ________
 
-**Where the cash is and how I can use it**
+## Worksheet 08. A practice ticket and confirmation
 
-Example: Verified savings-to-checking route
+**About 6 minutes.** Build a practice record and compare it with the mock confirmation. Keep a live order screen closed.
 
-Your notes: ________________________________________
+**Filled example**
 
-## Worksheet 03 · Cleared-pay contribution rule
+- Available cash, quote time, and currency: $35.00; 10:15 a.m. Eastern; U.S. dollars [Q]
+- Ticker, side, order type, and conditions: Practice ticker; buy limit at $70.00 [T]
+- Filled quantity and actual price: 0.495 share at $70.00 [T]
+- Trade amount, fees, and leftover cash: $34.65 trade, $0.00 fees, $0.35 remains
+- Status, next event and source: Filled [T]; check settlement terms separately
+- Minimum order or recurring instruction: Broker fraction policy remains open
 
-Write household-usable cash after any work costs or tax set-asides. Use a cautious date for each deposit that has yet to clear.
+**Your blank fields**
 
-**Slow, ordinary, and strong month amounts**
+- Available cash, quote time, and currency: ________ · Source or date: ________
+- Ticker, side, order type, and conditions: ________ · Source or date: ________
+- Filled quantity and actual price: ________ · Source or date: ________
+- Trade amount, fees, and leftover cash: ________ · Source or date: ________
+- Status, next event and source: ________ · Source or date: ________
+- Minimum order or recurring instruction: ________ · Source or date: ________
 
-Example: $1,560 / $1,820 / $2,130
+## Worksheet 09. Pause and restart
 
-Your notes: ________________________________________
+**About 5 minutes.** Name the new cash obligation and set a review date. Write a restart condition you can check.
 
-**Required expenses and known bills**
+**Filled example**
 
-Example: $1,660
+- Bill, amount, and date: Car repair, $275 due Friday [B1]
+- Reserve before and after: $475 before, $200 after
+- Chosen floor and recovery gap: $400 floor; $200 gap
+- Rebuild amount and condition: $50 in a usual month if other cash checks pass
+- Pending transfer status and cutoff: Scheduled; verify cutoff with provider [T1]
+- Restart condition and review date: Cash cleared, bills covered, floor restored; check next payday
 
-Your notes: ________________________________________
+**Your blank fields**
 
-**Cash margin and separate reserve check**
+- Bill, amount, and date: ________ · Source or date: ________
+- Reserve before and after: ________ · Source or date: ________
+- Chosen floor and recovery gap: ________ · Source or date: ________
+- Rebuild amount and condition: ________ · Source or date: ________
+- Pending transfer status and cutoff: ________ · Source or date: ________
+- Restart condition and review date: ________ · Source or date: ________
 
-Example: $120 cushion / check reserve floor
+## Worksheet 10. A headline fact check
 
-Your notes: ________________________________________
+**About 6 minutes.** Copy a single claim. Compare the same product, date, and metric before deciding what it means.
 
-**Slow-month gap and contribution**
+**Filled example**
 
-Example: $100 bill gap before margin / $0
+- Exact claim and product: A practice ETF returned 12% [H1]
+- Source, date and measure to open: Issuer's dated prices or total return table
+- One calculation supported by the inputs: $50 to $56 is a 12.00% price move if comparable
+- What remains unverified: Dates and total return definition
+- What it changes in the plan: No change established
+- One next check and when: Open current issuer performance table at my review
 
-Your notes: ________________________________________
+**Your blank fields**
 
-**Ordinary contribution I may consider**
+- Exact claim and product: ________ · Source or date: ________
+- Source, date and measure to open: ________ · Source or date: ________
+- One calculation supported by the inputs: ________ · Source or date: ________
+- What remains unverified: ________ · Source or date: ________
+- What it changes in the plan: ________ · Source or date: ________
+- One next check and when: ________ · Source or date: ________
 
-Example: Up to $40 when other checks pass
+## Worksheet 11. The quarterly check-in
 
-Your notes: ________________________________________
+**About 15 minutes.** Keep the review scope the same at both endpoints. Separate external deposits and withdrawals.
 
-**Usual review day**
+**Filled example**
 
-Example: After the second cleared deposit
+- Dates and account scope: Fictional quarter, one account [S1, S2]
+- Opening and ending account values: $350 opening and $420 ending
+- External deposits and withdrawals: $80 deposited and $20 withdrawn
+- Adjusted subtotal and residual change: $410 subtotal and $10 residual
+- Action and fact supporting it: Keep pause while reserve is below floor
+- Next review date or event: Review again after next quarter or a material change
 
-Your notes: ________________________________________
+**Your blank fields**
 
-**Fallback if pay is delayed**
+- Dates and account scope: ________ · Source or date: ________
+- Opening and ending account values: ________ · Source or date: ________
+- External deposits and withdrawals: ________ · Source or date: ________
+- Adjusted subtotal and residual change: ________ · Source or date: ________
+- Action and fact supporting it: ________ · Source or date: ________
+- Next review date or event: ________ · Source or date: ________
 
-Example: Review before the next large bill
+## Worksheet 12. My one-page investment plan
 
-Your notes: ________________________________________
+**About 10 minutes.** Keep the plan somewhere you can read it before the next deposit. Put open questions on the same page.
 
-## Worksheet 04 · Goal, date, and first milestone
+**Filled example**
 
-Use a firm or estimated due date. Count actual opportunities before the date. Use no growth assumption for this savings calculation.
+- Goal and use date: Future choices several years away
+- Protected bills, margin and reserve: Next bills; $50 daily margin; $400 reserve floor
+- Timing and possible contribution: Up to $35 after cleared pay, if cash checks pass
+- Investment job and verified evidence: Broad stock exposure; issuer objective [A1]
+- Pause and restart conditions: Pause below floor, then recheck bills and cash
+- First action, open fact and review date: Verify broker minimum; review after next cleared pay
 
-**Goal and due date or range**
+**Your blank fields**
 
-Example: Moving extras in about six months
+- Goal and use date: ________ · Source or date: ________
+- Protected bills, margin and reserve: ________ · Source or date: ________
+- Timing and possible contribution: ________ · Source or date: ________
+- Investment job and verified evidence: ________ · Source or date: ________
+- Pause and restart conditions: ________ · Source or date: ________
+- First action, open fact and review date: ________ · Source or date: ________
 
-Your notes: ________________________________________
+## Worksheet 13. A goal and its first milestone
 
-**Total estimate and amount already assigned**
+**About 5 minutes.** Use an actual bill or goal date. Count the available deposits on the calendar before choosing the amount.
 
-Example: $1,200 target / $300 assigned
+**Filled example**
 
-Your notes: ________________________________________
+- Goal and firm or flexible date: Moving extras in about six months [G1]
+- Cost and money already assigned: $1,200 estimate; $300 assigned
+- Gap: $900
+- Actual opportunities before payment: Six usual or five if one is delayed
+- Amount per opportunity: $150 for six; $180 for five
+- First milestone and what could change: Confirm move estimate and pay dates
 
-**Remaining gap**
+**Your blank fields**
 
-Example: $900
-
-Your notes: ________________________________________
-
-**Actual contribution opportunities**
-
-Example: Six
-
-Your notes: ________________________________________
-
-**Amount needed per opportunity**
-
-Example: $150
-
-Your notes: ________________________________________
-
-**Amount I can really set aside**
-
-Example: $150 under the example calendar
-
-Your notes: ________________________________________
-
-**First milestone or something I can change**
-
-Example: Confirm the final pay date and move quote
-
-Your notes: ________________________________________
-
-## Worksheet 05 · My decline rehearsal
-
-Use imaginary or rounded starting values. Hold contributions and withdrawals at zero so you can see the change in price.
-
-**Starting practice balance**
-
-Example: $500
-
-Your notes: ________________________________________
-
-**First decline, dollar amount, and balance after**
-
-Example: 10% / $50 lost / $450 remains
-
-Your notes: ________________________________________
-
-**Second decline, dollar amount, and balance after**
-
-Example: 20% / $100 lost / $400 remains
-
-Your notes: ________________________________________
-
-**Third decline, dollar amount, and balance after**
-
-Example: 35% / $175 lost / $325 remains
-
-Your notes: ________________________________________
-
-**Which real bills depend on this money**
-
-Example: No bills in this practice account
-
-Your notes: ________________________________________
-
-**What I would check if pay fell too**
-
-Example: Reserve, next bills, and cleared pay
-
-Your notes: ________________________________________
-
-**My calm-day review rule**
-
-Example: Review the goal and cash before deciding
-
-Your notes: ________________________________________
-
-## Worksheet 06 · What I would own
-
-Describe one option in ordinary words. Record the objective and date from a primary source. Leave unknown exposures open.
-
-**Goal and expected time before use**
-
-Example: Long-term goal / years away
-
-Your notes: ________________________________________
-
-**Exact option and type**
-
-Example: Fictional Fund Wide / stock fund
-
-Your notes: ________________________________________
-
-**What it holds and what job it could do**
-
-Example: Several industries / long-term exposure
-
-Your notes: ________________________________________
-
-**One way it could disappoint**
-
-Example: The broad stock market falls
-
-Your notes: ________________________________________
-
-**Overlap or concentration to check**
-
-Example: Company A also appears in Fund Focus
-
-Your notes: ________________________________________
-
-**Issuer document and date**
-
-Example: Holdings disclosure / fill in exact date
-
-Your notes: ________________________________________
-
-**Open question to verify**
-
-Example: How much is invested in the largest holdings?
-
-Your notes: ________________________________________
-
-## Worksheet 07 · Verify the fee and its source
-
-Put per-order amounts and annual figures on different lines. Write the document title and date so you can trace each number.
-
-**Fund name, relevant share class, and date**
-
-Example: Practice Fund A / fictional excerpt
-
-Your notes: ________________________________________
-
-**Gross annual expense ratio**
-
-Example: 0.25%
-
-Your notes: ________________________________________
-
-**Net annual expense ratio and waiver timing**
-
-Example: 0.15% / verify the applicable end date
-
-Your notes: ________________________________________
-
-**Dollar estimate using a steady example balance**
-
-Example: $1.50 at $1,000 for one year at 0.15%
-
-Your notes: ________________________________________
-
-**Brokerage fees or spread to investigate**
-
-Example: $2 example order charge / verify its conditions
-
-Your notes: ________________________________________
-
-**Source for each figure**
-
-Example: Prospectus and separate brokerage fee schedule
-
-Your notes: ________________________________________
-
-**What is still open**
-
-Example: Waiver end date and other account-specific costs
-
-Your notes: ________________________________________
-
-## Worksheet 08 · First-month action list
-
-Keep cash movement and the purchase separate. A practice run can stop before any real transfer or trade.
-
-**Goal, account type, and official terms to read**
-
-Example: Long-term / cash brokerage / fees and access
-
-Your notes: ________________________________________
-
-**First review date and cash checks**
-
-Example: After payday / next bills, margin, and reserve
-
-Your notes: ________________________________________
-
-**Proposed transfer date and amount**
-
-Example: After pay clears / $35 fictional example
-
-Your notes: ________________________________________
-
-**When cash is usable and what I need to confirm**
-
-Example: Read provider's availability rules
-
-Your notes: ________________________________________
-
-**Order details I would review**
-
-Example: Fund, direction, amount, type, and cost
-
-Your notes: ________________________________________
-
-**Confirmation I would check**
-
-Example: Price, shares, fees, status, and cash left
-
-Your notes: ________________________________________
-
-**Next date and place to change recurring settings**
-
-Example: Calendar check / provider's official controls
-
-Your notes: ________________________________________
-
-## Worksheet 09 · Pause and restart
-
-Record what actually posted. Set a date to review and write a condition that can be checked before new money moves.
-
-**What changed and when payment is due**
-
-Example: Car repair / Friday
-
-Your notes: ________________________________________
-
-**Bill, reserve before, and reserve after**
-
-Example: $275 / $475 before / $200 after
-
-Your notes: ________________________________________
-
-**Reserve floor and amount still needed**
-
-Example: $400 floor / $200 to rebuild
-
-Your notes: ________________________________________
-
-**Amount I can rebuild in a usual month**
-
-Example: $50 if the usual cash checks pass
-
-Your notes: ________________________________________
-
-**Any pending transfer and its real status**
-
-Example: Scheduled next week / verify cancellation cutoff
-
-Your notes: ________________________________________
-
-**Condition for resuming**
-
-Example: Reserve rebuilt, bills and checking margin covered
-
-Your notes: ________________________________________
-
-**Next review date**
-
-Example: First week after the next cleared pay
-
-Your notes: ________________________________________
-
-## Worksheet 10 · Headline and source check
-
-Describe the exact claim. Separate a verified source and its date from a guess or a personal interpretation.
-
-**Claim and exact product or subject**
-
-Example: Post claims a practice fund rose 12%
-
-Your notes: ________________________________________
-
-**Date range and metric**
-
-Example: Period and return measure unverified
-
-Your notes: ________________________________________
-
-**Primary source to open independently**
-
-Example: Issuer performance page or dated official notice
-
-Your notes: ________________________________________
-
-**Verified fact**
-
-Example: $50 to $56 is 12% if the quotes are accurate
-
-Your notes: ________________________________________
-
-**What this changes about my goal or budget**
-
-Example: No household change established
-
-Your notes: ________________________________________
-
-**If this is an account concern, verified contact**
-
-Example: Use the official provider contact route
-
-Your notes: ________________________________________
-
-**One next step and review date**
-
-Example: Open the appropriate source before making a decision
-
-Your notes: ________________________________________
-
-## Worksheet 11 · The quarterly check-in
-
-Identify the accounts and dates covered. Record external flows for that scope. Do the dollar reconciliation before interpreting performance.
-
-**Review period and accounts**
-
-Example: One long-term account / fictional quarter
-
-Your notes: ________________________________________
-
-**Goal, household, or reserve change**
-
-Example: Check reserve after a repair
-
-Your notes: ________________________________________
-
-**Opening value and deposits**
-
-Example: $350 + $80
-
-Your notes: ________________________________________
-
-**Withdrawals and subtotal**
-
-Example: $20 withdrawn / $410 subtotal
-
-Your notes: ________________________________________
-
-**Ending value and residual change**
-
-Example: $420 ending / $10 residual
-
-Your notes: ________________________________________
-
-**One decision and the fact that supports it**
-
-Example: Keep the pause while the reserve is below its floor
-
-Your notes: ________________________________________
-
-**Next review date**
-
-Example: Next quarter or sooner if a key bill moves
-
-Your notes: ________________________________________
-
-## Worksheet 12 · My one-page investment plan
-
-Use short sentences you can read on an ordinary payday. A plan that begins with a pause is a complete plan.
-
-**Goal and when I might use the money**
-
-Example: More choices many years from now
-
-Your notes: ________________________________________
-
-**Next bills, checking margin, and reserve floor**
-
-Example: Bills first / $50 margin / $400 reserve floor
-
-Your notes: ________________________________________
-
-**Source, timing, and possible contribution**
-
-Example: After cleared pay / up to $35 once checks pass
-
-Your notes: ________________________________________
-
-**Investment job and information I will verify**
-
-Example: Long-horizon exposure / purpose, holdings, and fees
-
-Your notes: ________________________________________
-
-**Pause and restart conditions**
-
-Example: Pause below the floor / restart only after rechecking cash
-
-Your notes: ________________________________________
-
-**Next review date and my first action**
-
-Example: First weekend of next month / check the reserve
-
-Your notes: ________________________________________
-
-**Ninety-day milestone and facts still open**
-
-Example: Three reviews / verify provider and fund terms
-
-Your notes: ________________________________________
-
-## Worksheet 13 · Check a public fund document
-
-Use the issuer's original document. Write each number with its unit, the exact row, and a link or file date you can check again.
-
-**Fund and ticker**
-
-Example: Vanguard fund, VTI
-
-Your notes: ________________________________________
-
-**Public source and document date**
-
-Example: Issuer summary prospectus, April 28, 2026
-
-Your notes: ________________________________________
-
-**Fee row and printed page**
-
-Example: Total annual fund operating expenses, printed page 1
-
-Your notes: ________________________________________
-
-**Annual rate with percent sign**
-
-Example: 0.03%
-
-Your notes: ________________________________________
-
-**Supplement or update and its date**
-
-Example: July 29, 2026: fund and index naming changes
-
-Your notes: ________________________________________
-
-**Steady-balance example**
-
-Example: $1,000 at 0.03% for one year is $0.30
-
-Your notes: ________________________________________
-
-**Brokerage cost or question and its source**
-
-Example: Check the broker's current schedule separately
-
-Your notes: ________________________________________
+- Goal and firm or flexible date: ________ · Source or date: ________
+- Cost and money already assigned: ________ · Source or date: ________
+- Gap: ________ · Source or date: ________
+- Actual opportunities before payment: ________ · Source or date: ________
+- Amount per opportunity: ________ · Source or date: ________
+- First milestone and what could change: ________ · Source or date: ________

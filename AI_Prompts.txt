@@ -1,108 +1,152 @@
 Your First Investment Plan with AI
 Copy-ready AI prompts
 
-Choose a prompt, paste it into a chat assistant, and answer with fictional or rounded figures. Keep identifying and account details offline.
-
-AI Lab 01 · Try a first budget question.
+AI Lab 01. Try a first budget question
+Use with the fictional numbers as printed.
 
 I am practicing with fictional numbers. After bills I have $100. I want to keep $50 in checking. Calculate what remains in two lines. Then ask one question about bills due before my next payday.
 
-AI Prompt 01 · Estimate what is available.
+AI Prompt 01. Find the low day before payday
+Use a rounded starting balance and dated transactions.
 
-Help me see what I can realistically set aside. Ask one question at a time. Use rounded amounts only. Start with take-home pay and the bills due before my next payday. Ask about regular essentials, variable essentials, minimum debt payments, and money assigned to known future bills. Build a typical-month and a tight-month table. Show the minus signs and all subtotals. Put any uncertain income on a separate line. Ask me how much room I want to leave in checking. Leave the decision to move money blank for me.
+Build a running balance for this fictional checking calendar. Wednesday starts at $280. Thursday insurance is $180 and groceries are $70. Friday expected pay is $500. The checking margin is $50. Show each date, event, change, balance, and amount below the margin if any. Mark the Friday amount pending until cleared. Ask what bills the Friday pay still needs to cover. If I replace the numbers, use only the dates and amounts I supply.
 
-AI Prompt 02 · Find my low-balance day.
+AI Prompt 02. Rehearse delayed pay
+Use the example or replace it with anonymous rounded figures.
 
-I will give you a fictional or rounded starting balance and a dated list of deposits and payments. Make a running-balance table in date order. Put uncertain deposits in a separate version. Identify the date and amount of the lowest projected balance. Then show the effect of a proposed transfer on that day. If two events share a date and their order matters, show the more cautious order and flag it for me to verify. Ask me to check the arithmetic with a calculator.
+Use three fictional usable pay amounts: $1,560, $1,820, and $2,130. Bills are $1,660 and the planned cushion is $120. For each month show the bill gap or remaining cash, then the maximum to consider after the cushion. Floor that last number at zero. For the ordinary month, delay a $200 deposit past the bill deadline and recalculate using available pay. Give a rule tied to a cleared deposit and one fallback review date I can set.
 
-AI Prompt 03 · Sort upcoming money jobs.
+AI Prompt 03. Build an ETF comparison
+Paste the entire packet. Practice funds are fictional.
 
-Help me label cash by its purpose. I will give rounded amounts, estimated due dates, and the consequence if a payment comes up short. Make three groups: scheduled needs, unexpected needs, and far-off goals. For each scheduled need, show the amount already assigned, the amount still needed, and how many saving opportunities I actually have. If I list one balance in more than one place, flag it. Ask which dates are firm and what I know about access to each pool of money.
+Use only this fictional source packet. [A1] Plain Market ETF tracks a U.S. stock index that includes large, midsize, and small companies. [A2] Annual fund operating expenses: 0.18%. [A3] Largest company weight: 8.00%, dated September 30, 2026. [B1] Big Company ETF tracks a large U.S. company index. [B2] Annual fund operating expenses: 0.18%. [B3] Largest company weight: 11.00%, dated September 30, 2026. In a table, show each fund's scope, expense rate, and largest company weight with the source tag. Estimate the annual fund cost on a steady $1,000. Label brokerage fees, complete holdings, and liquidity as missing if the packet does not show them. Give me the same result as one short paragraph per fund for a phone screen.
 
-AI Prompt 04 · Rehearse a near-term bill.
+AI Prompt 04. Try to disprove the comparison
+Use after the first answer, with the same source packet in view.
 
-Use this fictional example first: a $650 payment is due in two months and $350 is set aside. Show the monthly amount needed with two saving opportunities. Then move the due date one month earlier and show the new result with one opportunity. Next, help me do the same with my rounded numbers. State which facts came from me and what needs checking with the provider. Leave any product, bank, or investment decision for me.
+Check the comparison you just made against [A1] through [B3]. For each numeric claim, give the source tag, date if shown, and unit. Then list two statements that would need new information and name the exact public document or field to open. If you called either fund safer or better, explain what evidence you would need for that claim. Rewrite the result as two product descriptions and one question for me.
 
-AI Prompt 05 · Build three versions from cleared pay.
+AI Lab 02. Verify VTI and VV against public sources
+Attach public files or paste short labeled excerpts. Include cover or page headings.
 
-Help me write a contribution rule for irregular pay. Ask me for rounded slow, ordinary, and strong month amounts that have cleared. Ask whether those amounts already exclude work costs and tax set-asides. Show essential bills, known bill savings, and the cash margin. Show any shortfall before suggesting a next question. Separate the amount I could consider from the amount I decide to send. Give me a reminder I can put on my calendar, and leave my amount as a blank.
+Use only the VTI and VV sources I supply. Make one row per ticker with the benchmark and fund stock count from the September 30, 2026 fact sheets, and annual operating expenses from the April 28, 2026 summary prospectuses. For each value give its source tag, document date, printed page if visible, and the section or row name. Use the fund column for the count. If a July 29, 2026 supplement is present, explain the effect on the names separately. Say “not found in the supplied material” for missing fields. Estimate the annual fund expense at a steady $1,000. Do not infer full holdings overlap from the pages supplied.
 
-AI Prompt 06 · Delay one deposit.
+AI Prompt 05. Check what the AI may have mixed up
+Use the comparison answer and the same files.
 
-Take my short fictional calendar of deposits and bills. Show the original running balance and a second version with one deposit delayed by seven days. Keep every bill date fixed unless I tell you it is flexible. Identify the first day I fall below the margin I give you and the first day I run short. Show what pausing a planned contribution changes and which gap still needs a separate plan. Ask me to verify which deposits and charges have actually posted.
+Audit the previous answer one field at a time. Flag any index column used as a fund count, any rate copied without a percent sign, any current name assigned to the April cover, and any invented page number. For an item you cannot verify, leave it open and tell me what to look for in the original. Then return a plain-text phone version with one paragraph per fund.
 
-AI Prompt 07 · Turn a goal into a first milestone.
+AI Prompt 06. Compare two mixes for the same goal
+Use fictional market weights or public dated weights from comparable files.
 
-Ask what I want the money to do, when I might need it, what I have assigned, and what I can afford to set aside. Ask for a low and high estimate if the total is uncertain. Count the remaining contributions that can arrive before the due date. Show the gap and the amount needed per contribution without assuming any investment return. Give me one first milestone I can control and one question about what is flexible. Flag estimates I need to confirm.
+My fictional goal is more choices many years from now. This example has $1,000 assigned to that goal. The reserve and moving deposit are separate. Compare $500 Wide plus $500 Focus with $750 Wide plus $250 Focus. Company A weighs 10% in Wide and 30% in Focus. For each mix, show the dollars and percent in Company A through both funds and combined. Explain one fact this calculation establishes and two things it cannot establish. List the public evidence I would need before using actual fund weights.
 
-AI Prompt 08 · Test two changes to the same goal.
+AI Prompt 07. Audit a holdings list before using it
+Use a small public excerpt or the practice figures. State whether the lists are complete.
 
-I will give you a target, a starting amount, a feasible contribution, and a deadline. Calculate the regular no-growth plan first. Recalculate with one fewer contribution, then with a higher target I choose. Show the amount saved by the deadline and the remaining gap in each case. Ask me what expense, amount, or date is flexible. Give me a draft decision sentence with blanks. Leave investment products and expected returns out of the exercise.
+Check whether my two holdings lists have the same as-of date, the same weight units, and a security identifier that can be matched. State whether each list is complete, partial, or unclear from the supplied input. If the lists are partial, show shared names in the supplied rows and leave whole-fund overlap open. If both are verified complete, explain how I could verify the sum of the smaller weights of matched securities, what to do with unmatched entries, and how share classes and cash affect the definition.
 
-AI Prompt 09 · Translate a percentage into dollars.
+AI Prompt 08. Compare two loss scenarios
+Keep contributions and withdrawals at zero for this practice.
 
-Use my fictional starting balance and the drop sizes I give you. Calculate the dollar lost, the amount remaining, and the percentage gain from that lower amount needed to reach the starting balance. Show the arithmetic and round only the final percentage. Assume no deposits, withdrawals, or fees. If the example falls to zero, explain why the recovery percentage from zero is undefined. Ask whether any bill depends on this money and whether its due date can move.
+I have two fictional $1,000 portfolios. Mix A is $800 stocks and $200 bonds. Mix B is $600 stocks and $400 bonds. In scenario one, stocks fall 30% and bonds fall 5%. In scenario two, stocks fall 10% and bonds fall 20%. Show the dollar loss by part, the total loss, and the ending value. Recheck that ending value plus the loss equals $1,000. Explain how the comparison changes between scenarios. Say explicitly that the moves are assumptions, and leave any forecast out.
 
-AI Prompt 10 · Practice what I would do after a drop.
+AI Prompt 09. Rehearse a price drop and a pay change
+Use rounded or completely fictional amounts.
 
-Help me rehearse a market decline using fictional balances. Ask me what my investment money is for, when I may need it, and what bills are covered by other cash. Give me two scenarios: prices fall while my income stays steady, and prices fall while my take-home pay drops. Ask me to identify what changed about the goal in each version. Draft a three-question decision checklist. Avoid forecasts, trade instructions, and claims about when the price may recover.
+Use a fictional $500 practice balance and a 20% decline with no flows. Show the loss and what remains. Case 1 has no new household bill. Case 2 has a $200 bill due before the next cleared pay and cash of unknown amount. In both cases give the next fact I need. Keep portfolio value, available cash, and the new bill in separate fields. In case 2 do not assume the investment covers the bill or that I have any cash to add.
 
-AI Prompt 11 · Explain what I would own.
+AI Prompt 10. Put every fee in the right column
+Paste a fund fee row and a separate broker fee excerpt or use the fictional example.
 
-Teach me to describe a cash deposit, an individual stock, an individual bond, and a fund in plain American English. For each, give me one use, one way it can disappoint, and one thing to verify in an official document. Ask me to explain each in my own words. If I give you a made-up fund objective, identify what it holds and what the objective leaves unknown. Avoid recommending a specific product.
+Use this fictional example: [F] total annual fund operating expenses 0.18%; [B] $2 per purchase and no other brokerage information supplied; [Q] bid $69.98 and ask $70.02 at the same time. Show annual fund cost on a steady $1,000, direct broker cost for four buys, and the dollar spread per full share at that moment. For each answer show the arithmetic, unit, time basis, and source tag. Leave taxes and currency conversion open. Do not treat the quoted spread as a fixed commission or a guaranteed fill price.
 
-AI Prompt 12 · Check for overlap I might miss.
+AI Prompt 11. Compare monthly and quarterly purchase costs
+State whether your total budget includes the order fee.
 
-I will give you two fictional fund weights and the percent of each fund held in the same company. Assume those percentages are accurate and refer to the same date in this exercise. Show how to multiply each fund weight by its company weight and add the results. Then ask which dated issuer document would verify each number in real life. List what else I would need to judge concentration. Treat missing holdings as unknown.
+Compare two fictional schedules over three months. I set aside $35 each month and spend at most $105 including fees. Every purchase costs $2. In schedule A I place three monthly purchases. In schedule B I place one at the end. Show total fees and dollars available to invest in each schedule. Then list the order minimum, fractional-share availability, quote timing, and currency conversion as items to verify with my broker. Leave price outcomes open.
 
-AI Prompt 13 · Read my practice fee excerpt.
+AI Prompt 12. Find the local questions I need answered
+Give only jurisdiction and a generic account type. Leave your identifying information out.
 
-I will paste a short public or fictional fee excerpt. Extract the fund name if it is stated, the document date, the gross and net expense ratios, and any stated fee waiver end date. Quote only the few words next to each figure so I can find it myself. Mark missing fields “verify in source.” Show a simple one-year dollar estimate at a steady fictional balance. List brokerage fees and taxes as separate questions if the text does not cover them.
+I am learning about [local market] and a generic [account type]. Give me a checklist for verifying whether I can buy the product, the minimum or lot size, trading and currency fees, withdrawal conditions, and where local tax rules are explained. Label what a broker, issuer, exchange, or tax authority should confirm. Do not guess my eligibility, tax rate, or legal status. In each line leave room for the exact document and its date.
 
-AI Prompt 14 · Compare two small-purchase schedules.
+AI Prompt 13. Translate a document without changing its meaning
+Paste only a small public excerpt and include its date.
 
-I will give you a monthly dollar amount, two fictional order schedules, and a fee per order. Count the orders in each schedule and show the total fees and fees as a share of the dollars set aside. State whether the example assumes the fees come out of those dollars or are paid separately. List any price, timing, or account details the exercise leaves unknown. Ask me to check the current brokerage fee schedule for the exact orders.
+Explain this public disclosure excerpt in simple English. Keep its original labels and units next to your explanation. Say whether each amount is a management fee, a custody charge, a total expense measure, a trading rule, or still unclear. If the fee varies by asset tier, explain that structure without inventing one universal rate. Give me one question I can send to the broker or issuer to confirm what affects my account.
 
-AI Lab 02 · Verify a fee in a public document.
+AI Prompt 14. Rehearse an order from a quote
+Use the fictional quote. Keep the exercise outside a live ticket.
 
-Use the public fund document or excerpts I provide. Return the ticker, the date on the summary prospectus, the annual operating expense ratio with its percent sign, the exact row label, and the printed page number if shown. Find any newer dated supplement and state what it changes. Quote only the field or a short phrase that helps me find it. Say “not found in the supplied material” for missing facts. List brokerage charges separately. Show the estimated annual fund cost on a steady $1,000 balance and show the arithmetic.
+This is a fictional practice quote at 10:15 a.m. Eastern. The bid is $69.98 and the ask is $70.02. The practice budget is $35. Give me the spread per share and a plain-language comparison between a market buy and a buy limit at $70.00. Do not assume a fill, order availability, a commission amount, or fractional shares. List what to verify before I would submit a real order, including quote freshness, available cash, fund identity, lot size, total cost, and order duration.
 
-AI Prompt 15 · Prepare a first-month checklist.
+AI Prompt 15. Read a fictional order confirmation
+Use only the mock data with no identifying account details.
 
-Help me prepare a first-month checklist without opening accounts or placing trades. Ask where the money comes from, when it clears, what bills are due, and what cash margin I want to protect. Make separate checks for reading account terms, moving cash, reviewing an order, and reading the confirmation. Leave room for unresolved facts and include a zero-contribution option. Tell me which details to check with the provider directly. Do not request logins, identifying information, or screenshots.
+Here is a fictional confirmation: buy limit $70.00, 0.495 share filled at $70.00, commission $0.00, starting cash $35.00. Check the trade amount and cash remaining. Now imagine the status says open and no amount filled is shown. Tell me what remains unknown and what to check in the provider's order history. Separately list when I would need the settlement or cash-availability policy.
 
-AI Prompt 16 · Read a fictional order confirmation.
+AI Prompt 16. Rebuild a reserve over time
+Give a rounded starting balance, an optional rebuild amount and a floor.
 
-I will give you a practice order with quantity, price, and a stated commission. Multiply the quantity and price, add the commission if one is charged, and show what should remain from the starting cash. Distinguish a submitted order from an executed order. If there is a mismatch, give me a short question to ask the brokerage. Leave all choices about submitting, changing, or canceling orders to me.
+My practice reserve is $200 after a repair. The threshold I chose is $400. Assume I can add $50 at the end of each month, with no other movements. Show month zero through month five. Compare a path with all deposits to one with no deposit in month two. Mark the first month in each path at or above $400. Treat dates as scenario results. Give me a separate checklist for checking actual bills, cleared pay, and the transfer status before I restart.
 
-AI Prompt 17 · Write a pause and restart rule.
+AI Prompt 17. Turn a surprise bill into a clear decision
+Work with a fictional or rounded scenario. Give a review date you could change.
 
-I will give you a fictional unexpected bill, when it is due, my reserve before payment, my chosen floor, and the amount I can set aside in a typical or tight month. Show the reserve after payment and the gap to my floor. Show a simple month-by-month rebuild with one tight month. Ask whether a recurring transfer is pending and what I need to verify with the provider. Draft an “if, then, check again” sentence for me to edit.
+A fictional household has a $275 repair due Friday. Its reserve is $475 before the repair and the household chose a $400 floor. It usually rebuilds $50 a month. The next fund contribution is scheduled but its status is unknown. Return two lines headed Pause condition and Restart condition, one calendar reminder, and three facts the provider or the household must confirm. Separate what is already known from assumptions about the order or transfer.
 
-AI Prompt 18 · Explain the interruption to my household.
+AI Prompt 18. Check a claim without trusting the headline
+Paste a public sentence or use the practice claim. Include dates only if you have them.
 
-Help me draft a brief household note about a fictional expense. Ask for the amount, the due date, which available money is already assigned, and the next review date. Give me a version in three sentences: what happened, what action I propose, and what we need to decide together. Mark any amount as an estimate if I say it is uncertain. Leave out account identifiers and personal details.
+Claim: This practice ETF returned 12%. The only supplied values are $50 and $56, with no dates or return definition. State what you can calculate conditionally, what remains unverified, and the original source and fields I should open to compare prices, NAV, or total return. If you search, label likely links as leads until I open them. What could make a correct 12% calculation a misleading comparison?
 
-AI Prompt 19 · Turn one headline into a fact check.
+AI Prompt 19. Tell me if the verified fact matters to my plan
+Supply the checked fact and a one-sentence fictional goal.
 
-Here is a fictional headline or a short public excerpt. Write its main claim as a single checkable sentence. Identify the subject, date range, metric, and the original source that would establish it. Mark any field I haven't provided as unknown. Separate the original claim from your interpretation. Give me questions to ask when I open the primary source. Avoid invented URLs, forecasts, and trading suggestions.
+This is the checked source: [paste one verified fact and its date]. This is the practice goal: [goal and time horizon]. Name one decision the fact could affect and one decision it cannot establish by itself. Give me the smallest next action that would improve the evidence. If someone is asking me to act quickly or send money, suggest a way to find the provider or regulator independently. Leave the buy or sell decision to me.
 
-AI Prompt 20 · Check whether a verified event affects my plan.
+AI Prompt 20. Reconcile a practice quarter
+Specify the accounts included before supplying rounded figures.
 
-I will give you one fictional verified event and a rounded description of my goal, deadline, cash floor, and investment purpose. Ask whether the event changes a household bill, my available cash, the product's objective, its costs, or the security of my account. Show a question for each applicable change and one thing I can check directly. If no material change is established, say which evidence is missing. Leave any action to me.
+One fictional account opens at $350 and ends at $420. External deposits are $80 and withdrawals are $20. Calculate the flow-adjusted subtotal and the residual dollar change, with arithmetic. Then explain why the residual by itself cannot establish a precise percentage return. Ask whether any transfer shown was between accounts that belong inside the review scope and whether statement dates match.
 
-AI Prompt 21 · Reconcile a fictional account quarter.
+AI Prompt 21. Make a fifteen-minute review
+Use rounded results and anonymous notes.
 
-Use rounded example balances and external cash flows that I provide. List the beginning value, deposits, withdrawals, subtotal, ending value, and residual dollar change. Ask whether any amounts are internal trades, transfers within the scope, or distributions already included in the ending value. Check that the time periods match. Do not label the residual as a percentage return. End by asking which number I can verify on the statement.
+Give me three five-minute blocks. In the first check my goal, reserve and changes in expenses. In the second check the account scope, dates, external flows and residual balance change. In the third choose from keep the rule, adjust the contribution, pause, or reopen fund research. Ask for the one fact that could justify any change. Add one next review date or an earlier trigger. Do not treat a balance increase as investment return.
 
-AI Prompt 22 · Guide a short quarterly review.
+AI Prompt 22. Draft the one-page plan
+Use the items from the workbook, with rounded or fictional inputs.
 
-Run a 15-minute review in three rounds. First, ask about my goal, due dates, reserve, and cleared pay. Second, ask which recorded amounts I want to verify, using rounded figures. Third, help me state one action, its reason, and a date for the next check. Mark all facts I haven't verified. If my situation stayed steady, give me space to keep the plan and put the next review on my calendar.
+Draft one page with these fields: goal and date, money reserved for near-term bills, cash floor, ordinary contribution rule, investment job, pause-and-restart conditions, next review, and one open question. Use only my notes. Keep a zero contribution if that follows from the rule. Label any family decision I have not made as open. Keep any claim about an actual fund tied to the issuer source and date I supplied.
 
-AI Prompt 23 · Draft my one-page plan.
+AI Prompt 23. Stress test my written plan
+Paste an anonymous practice plan and choose fictional amounts.
 
-Ask me for a goal and its date, the money already promised to bills, a cash margin and reserve floor, my tentative contribution rule, a pause and restart condition, and my next review date. Use rounded numbers and let me answer one question at a time. Make one short line for each decision. Put unresolved facts under “to verify” and identify the appropriate source where possible. Do not fill an unknown with a guess. End with a draft I can edit and keep offline.
+Rehearse three situations with my fictional plan: income arrives a week late, an unexpected bill reduces the reserve, and the investment falls 20% while the household figures stay the same. For each situation show the changed input, which plan line it touches, which action might change, and one source or account fact to check. Then tell me where my plan is ambiguous. Do not predict a market outcome or choose a fund.
 
-AI Prompt 24 · Review my plan with three surprises.
+AI Prompt 24. Compare price and NAV without mixing dates
+Use the fictional entries or a dated public table.
 
-I will paste a short fictional or anonymized plan I wrote. Test it with a late paycheck, a new bill, and a market drop. Describe what triggers a review in each case and show which parts of the plan still make sense. Point out any action that depends on money or information I don't yet have. List a single question I can answer first. Do not choose investments, place trades, or invent rules about the account.
+Use these fictional records only. [M1] Monday closing market price $100.25. [M2] Monday NAV $100.00. [M3] Tuesday quote $100.60 with time missing. [M4] Tuesday NAV unavailable. Calculate Monday's simple premium or discount as (price minus NAV) divided by NAV. Give the result in dollars and as a percent, and show the tags. Explain which Tuesday information is missing and why carrying Monday's NAV forward does not answer Tuesday's question.
+
+AI Prompt 25. Choose comparable return rows
+Copy the measure and period as printed in the public document.
+
+Here is a fictional return table. [C1] Fund C NAV total return, one year through September 30, 7.00%. [C2] Fund C NAV total return, one year through August 31, 7.50%. [D1] Fund D market-price total return, one year through September 30, 8.00%. [D2] Fund D NAV total return, one year through September 30, 7.50%. Select the two rows that compare NAV total return through September 30. Show the source tags, the difference in percentage points, and why the other rows do not belong in that comparison. State what this result leaves open about an actual buyer's return.
+
+AI Prompt 26. Make a first pass through a company filing
+Paste a short public excerpt or use the fictional table.
+
+Use only these fictional rows for the same two periods, in millions. [R1] revenue 120 this year and 100 last year. [R2] net income 6 and 8. [R3] cash from operations 4 and 10. Show the change in dollars for each item with its tag and unit. Separate what happened from possible explanations. List the report sections to open for two of the explanations. Do not invent a cause, valuation, or stock recommendation.
+
+AI Prompt 27. Draft a decision note without a winner
+Give your stated investment job and the evidence for each candidate.
+
+Use two fictional choices. Fund E includes large, midsize, and small companies with 0.24% annual operating expenses. Fund F includes large companies with 0.08%. My practice goal needs exposure to both large and smaller companies. Estimate the annual fee difference on a steady $1,000. Show which part of my goal each choice covers, which information is still missing, and the closest equivalent comparison I could make next. Do not rank future performance or issue a buy instruction.
+
+AI Prompt 28. Resolve two conflicting AI answers
+Use a public excerpt with both rows, or use the fictional labels below.
+
+Two outputs for the same fictional fund gave 0.25% and 0.15%. The public excerpt supplied for practice says [F1] gross annual expenses 0.25%; [F2] net annual expenses 0.15% while a waiver applies; no expiry date supplied. Reconcile the outputs field by field. Show the labels and units, describe what is still missing, and tell me what to look for in the original fee notes. Do not average the percentages or assume the waiver lasts permanently.
