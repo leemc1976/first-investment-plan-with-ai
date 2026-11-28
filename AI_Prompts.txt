@@ -1,0 +1,100 @@
+Your First Investment Plan with AI
+Copy-ready AI prompts
+
+Choose a prompt, paste it into a chat assistant, and answer with fictional or rounded figures. Keep identifying and account details offline.
+
+AI Prompt 01 · Estimate what is available.
+
+Help me see what I can realistically set aside. Ask one question at a time. Use rounded amounts only. Start with take-home pay and the bills due before my next payday. Ask about regular essentials, variable essentials, minimum debt payments, and money assigned to known future bills. Build a typical-month and a tight-month table. Show the minus signs and all subtotals. Put any uncertain income on a separate line. Ask me how much room I want to leave in checking. Leave the decision to move money blank for me.
+
+AI Prompt 02 · Find my low-balance day.
+
+I will give you a fictional or rounded starting balance and a dated list of deposits and payments. Make a running-balance table in date order. Put uncertain deposits in a separate version. Identify the date and amount of the lowest projected balance. Then show the effect of a proposed transfer on that day. If two events share a date and their order matters, show the more cautious order and flag it for me to verify. Ask me to check the arithmetic with a calculator.
+
+AI Prompt 03 · Sort upcoming money jobs.
+
+Help me label cash by its purpose. I will give rounded amounts, estimated due dates, and the consequence if a payment comes up short. Make three groups: scheduled needs, unexpected needs, and far-off goals. For each scheduled need, show the amount already assigned, the amount still needed, and how many saving opportunities I actually have. If I list one balance in more than one place, flag it. Ask which dates are firm and what I know about access to each pool of money.
+
+AI Prompt 04 · Rehearse a near-term bill.
+
+Use this fictional example first: a $650 payment is due in two months and $350 is set aside. Show the monthly amount needed with two saving opportunities. Then move the due date one month earlier and show the new result with one opportunity. Next, help me do the same with my rounded numbers. State which facts came from me and what needs checking with the provider. Leave any product, bank, or investment decision for me.
+
+AI Prompt 05 · Build three versions from cleared pay.
+
+Help me write a contribution rule for irregular pay. Ask me for rounded slow, ordinary, and strong month amounts that have cleared. Ask whether those amounts already exclude work costs and tax set-asides. Show essential bills, known bill savings, and the cash margin. Show any shortfall before suggesting a next question. Separate the amount I could consider from the amount I decide to send. Give me a reminder I can put on my calendar, and leave my amount as a blank.
+
+AI Prompt 06 · Delay one deposit.
+
+Take my short fictional calendar of deposits and bills. Show the original running balance and a second version with one deposit delayed by seven days. Keep every bill date fixed unless I tell you it is flexible. Identify the first day I fall below the margin I give you and the first day I run short. Show what pausing a planned contribution changes and which gap still needs a separate plan. Ask me to verify which deposits and charges have actually posted.
+
+AI Prompt 07 · Turn a goal into a first milestone.
+
+Ask what I want the money to do, when I might need it, what I have assigned, and what I can afford to set aside. Ask for a low and high estimate if the total is uncertain. Count the remaining contributions that can arrive before the due date. Show the gap and the amount needed per contribution without assuming any investment return. Give me one first milestone I can control and one question about what is flexible. Flag estimates I need to confirm.
+
+AI Prompt 08 · Test two changes to the same goal.
+
+I will give you a target, a starting amount, a feasible contribution, and a deadline. Calculate the regular no-growth plan first. Recalculate with one fewer contribution, then with a higher target I choose. Show the amount saved by the deadline and the remaining gap in each case. Ask me what expense, amount, or date is flexible. Give me a draft decision sentence with blanks. Leave investment products and expected returns out of the exercise.
+
+AI Prompt 09 · Translate a percentage into dollars.
+
+Use my fictional starting balance and the drop sizes I give you. Calculate the dollar lost, the amount remaining, and the percentage gain from that lower amount needed to reach the starting balance. Show the arithmetic and round only the final percentage. Assume no deposits, withdrawals, or fees. If the example falls to zero, explain why the recovery percentage from zero is undefined. Ask whether any bill depends on this money and whether its due date can move.
+
+AI Prompt 10 · Practice what I would do after a drop.
+
+Help me rehearse a market decline using fictional balances. Ask me what my investment money is for, when I may need it, and what bills are covered by other cash. Give me two scenarios: prices fall while my income stays steady, and prices fall while my take-home pay drops. Ask me to identify what changed about the goal in each version. Draft a three-question decision checklist. Avoid forecasts, trade instructions, and claims about when the price may recover.
+
+AI Prompt 11 · Explain what I would own.
+
+Teach me to describe a cash deposit, an individual stock, an individual bond, and a fund in plain American English. For each, give me one use, one way it can disappoint, and one thing to verify in an official document. Ask me to explain each in my own words. If I give you a made-up fund objective, identify what it holds and what the objective leaves unknown. Avoid recommending a specific product.
+
+AI Prompt 12 · Check for overlap I might miss.
+
+I will give you two fictional fund weights and the percent of each fund held in the same company. Assume those percentages are accurate and refer to the same date in this exercise. Show how to multiply each fund weight by its company weight and add the results. Then ask which dated issuer document would verify each number in real life. List what else I would need to judge concentration. Treat missing holdings as unknown.
+
+AI Prompt 13 · Read my practice fee excerpt.
+
+I will paste a short public or fictional fee excerpt. Extract the fund name if it is stated, the document date, the gross and net expense ratios, and any stated fee waiver end date. Quote only the few words next to each figure so I can find it myself. Mark missing fields “verify in source.” Show a simple one-year dollar estimate at a steady fictional balance. List brokerage fees and taxes as separate questions if the text does not cover them.
+
+AI Prompt 14 · Compare two small-purchase schedules.
+
+I will give you a monthly dollar amount, two fictional order schedules, and a fee per order. Count the orders in each schedule and show the total fees and fees as a share of the dollars set aside. State whether the example assumes the fees come out of those dollars or are paid separately. List any price, timing, or account details the exercise leaves unknown. Ask me to check the current brokerage fee schedule for the exact orders.
+
+AI Prompt 15 · Prepare a first-month checklist.
+
+Help me prepare a first-month checklist without opening accounts or placing trades. Ask where the money comes from, when it clears, what bills are due, and what cash margin I want to protect. Make separate checks for reading account terms, moving cash, reviewing an order, and reading the confirmation. Include leaves for unresolved facts and a zero-contribution option. Tell me which details to check with the provider directly. Do not request logins, identifying information, or screenshots.
+
+AI Prompt 16 · Read a fictional order confirmation.
+
+I will give you a practice order with quantity, price, and a stated commission. Multiply the quantity and price, add the commission if one is charged, and show what should remain from the starting cash. Distinguish a submitted order from an executed order. If there is a mismatch, give me a short question to ask the brokerage. Leave all choices about submitting, changing, or canceling orders to me.
+
+AI Prompt 17 · Write a pause and restart rule.
+
+I will give you a fictional unexpected bill, when it is due, my reserve before payment, my chosen floor, and the amount I can set aside in a typical or tight month. Show the reserve after payment and the gap to my floor. Show a simple month-by-month rebuild with one tight month. Ask whether a recurring transfer is pending and what I need to verify with the provider. Draft an “if, then, check again” sentence for me to edit.
+
+AI Prompt 18 · Explain the interruption to my household.
+
+Help me draft a brief household note about a fictional expense. Ask for the amount, the due date, which available money is already assigned, and the next review date. Give me a version in three sentences: what happened, what action I propose, and what we need to decide together. Mark any amount as an estimate if I say it is uncertain. Leave out account identifiers and personal details.
+
+AI Prompt 19 · Turn one headline into a fact check.
+
+Here is a fictional headline or a short public excerpt. Write its main claim as a single checkable sentence. Identify the subject, date range, metric, and the original source that would establish it. Mark any field I haven't provided as unknown. Separate the original claim from your interpretation. Give me questions to ask when I open the primary source. Avoid invented URLs, forecasts, and trading suggestions.
+
+AI Prompt 20 · Check whether a verified event affects my plan.
+
+I will give you one fictional verified event and a rounded description of my goal, deadline, cash floor, and investment purpose. Ask whether the event changes a household bill, my available cash, the product's objective, its costs, or the security of my account. Show a question for each applicable change and one thing I can check directly. If no material change is established, say which evidence is missing. Leave any action to me.
+
+AI Prompt 21 · Reconcile a fictional account quarter.
+
+Use rounded example balances and external cash flows that I provide. List the beginning value, deposits, withdrawals, subtotal, ending value, and residual dollar change. Ask whether any amounts are internal trades, transfers within the scope, or distributions already included in the ending value. Check that the time periods match. Do not label the residual as a percentage return. End by asking which number I can verify on the statement.
+
+AI Prompt 22 · Guide a short quarterly review.
+
+Run a 15-minute review in three rounds. First, ask about my goal, due dates, reserve, and cleared pay. Second, ask which recorded amounts I want to verify, using rounded figures. Third, help me state one action, its reason, and a date for the next check. Mark all facts I haven't verified. If my situation stayed steady, give me space to keep the plan and put the next review on my calendar.
+
+AI Prompt 23 · Draft my one-page plan.
+
+Ask me for a goal and its date, the money already promised to bills, a cash margin and reserve floor, my tentative contribution rule, a pause and restart condition, and my next review date. Use rounded numbers and let me answer one question at a time. Make one short line for each decision. Put unresolved facts under “to verify” and identify the appropriate source where possible. Do not fill an unknown with a guess. End with a draft I can edit and keep offline.
+
+AI Prompt 24 · Review my plan with three surprises.
+
+I will paste a short fictional or anonymized plan I wrote. Test it with a late paycheck, a new bill, and a market drop. Describe what triggers a review in each case and show which parts of the plan still make sense. Point out any action that depends on money or information I don't yet have. List a single question I can answer first. Do not choose investments, place trades, or invent rules about the account.
