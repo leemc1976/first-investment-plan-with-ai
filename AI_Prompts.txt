@@ -61,7 +61,7 @@ I will give you a monthly dollar amount, two fictional order schedules, and a fe
 
 AI Prompt 15 · Prepare a first-month checklist.
 
-Help me prepare a first-month checklist without opening accounts or placing trades. Ask where the money comes from, when it clears, what bills are due, and what cash margin I want to protect. Make separate checks for reading account terms, moving cash, reviewing an order, and reading the confirmation. Include leaves for unresolved facts and a zero-contribution option. Tell me which details to check with the provider directly. Do not request logins, identifying information, or screenshots.
+Help me prepare a first-month checklist without opening accounts or placing trades. Ask where the money comes from, when it clears, what bills are due, and what cash margin I want to protect. Make separate checks for reading account terms, moving cash, reviewing an order, and reading the confirmation. Leave room for unresolved facts and include a zero-contribution option. Tell me which details to check with the provider directly. Do not request logins, identifying information, or screenshots.
 
 AI Prompt 16 · Read a fictional order confirmation.
 
